@@ -21,8 +21,12 @@
 
 ## 二、30 秒启动方式
 
-1. 下载本目录下的 **[AGENT_RED_BLUE_BOOTSTRAP_PLAYBOOK.md](AGENT_RED_BLUE_BOOTSTRAP_PLAYBOOK.md)** 作为附件发给新的 AI Agent；
-2. 复制下方提示词，仅替换 `<你的 asp_... Token>` 后发送即可：
+1. 登录 [玻尔科学空间赛事平台](https://play.bohrium.com) → 左侧 **「工作台 → API 与 Agent」** → 下方 **「API 令牌」** 输入名称并点击 **「生成令牌」**，复制 `asp_...` 令牌：
+
+   ![在玻尔平台获取 API 令牌示意图](../assets/get_api_token_guide.png)
+
+2. 下载本目录下的 **[AGENT_RED_BLUE_BOOTSTRAP_PLAYBOOK.md](AGENT_RED_BLUE_BOOTSTRAP_PLAYBOOK.md)** 作为附件发给新的 AI Agent；
+3. 复制下方提示词，仅替换 `<你的 asp_... Token>` 后发送即可：
 
 ```text
 请严格按照附件《AGENT_RED_BLUE_BOOTSTRAP_PLAYBOOK.md》执行，使用我提供的这个新账号 API，从零开始独立思考，完成「玻尔 × 北化联合赛（BUCT P1）」全部 10 道赛题的开发、单轮红蓝对抗选优并尽快正式提交。
