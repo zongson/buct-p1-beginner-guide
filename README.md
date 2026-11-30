@@ -48,10 +48,12 @@
 ## 三、30 秒极速启动步骤（小白照抄即可）
 
 1. **获取你的 API Token**：登录 [玻尔科学空间赛事平台](https://play.bohrium.com)，在个人主页复制你的 API Token（以 `asp_` 开头）。
-2. **选定 1 份 `.md` 手册**：
+   <img width="1024" height="566" alt="image" src="https://github.com/user-attachments/assets/fd91198d-27f6-4906-b980-29fc39d0ec69" />
+
+3. **选定 1 份 `.md` 手册**：
    - 想最快稳妥交完 10 题 → 下载 **[01-fast-track/FAST_TRACK_AGENT_PLAYBOOK.md](01-fast-track/FAST_TRACK_AGENT_PLAYBOOK.md)**；
    - 不赶时间、用玻尔平台免费赠送额度深度跑红蓝对抗 → 下载 **[02-red-blue-adversarial/AGENT_RED_BLUE_BOOTSTRAP_PLAYBOOK.md](02-red-blue-adversarial/AGENT_RED_BLUE_BOOTSTRAP_PLAYBOOK.md)**。
-3. **发给任意新的 AI Agent**：把选好的 `.md` 文件作为附件发给新 Agent，并复制该子项目 `README.md` 里的 3 行一键启动提示词（只填入你的 `asp_...` Token）发送即可。
+4. **发给任意新的 AI Agent**：把选好的 `.md` 文件作为附件发给新 Agent，并复制该子项目 `README.md` 里的 3 行一键启动提示词（只填入你的 `asp_...` Token）发送即可。
 
 ---
 
