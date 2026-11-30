@@ -71,7 +71,3 @@ buct-p1-beginner-guide/
 ```
 
 ---
-
-## 五、相关参考
-
-- 全部 10 道赛题 V4 实战开源作品集：[zongson/bohrium-buct-p1-skills](https://github.com/zongson/bohrium-buct-p1-skills)
